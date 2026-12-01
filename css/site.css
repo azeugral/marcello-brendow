@@ -307,3 +307,11 @@ body::after{content:"";position:fixed;inset:-60%;z-index:90;pointer-events:none;
 }
 @media (max-width:360px){.marca{font-size:15px;letter-spacing:.03em}}
 @media (max-height:500px) and (orientation:landscape){.nome{font-size:clamp(26px,4.4vw,48px)}}
+
+/* brasão no nav no lugar do nome (o nome já está no hero) */
+.marca{display:block;line-height:0}
+.marca img{height:50px;width:auto;transition:opacity .3s var(--ease)}
+.marca:hover img{opacity:.85}
+@media (max-width:900px){.marca img{height:42px}}
+@media (max-width:360px){.marca img{height:38px}}
+@media (max-height:500px) and (orientation:landscape){.palco{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.marca img{height:38px}}
